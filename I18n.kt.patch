@@ -1,0 +1,13 @@
+diff --git a/android/app/src/main/java/io/github/sherazi5110/cloudstream/I18n.kt b/android/app/src/main/java/io/github/sherazi5110/cloudstream/I18n.kt
+index cae5257..49d751f 100644
+--- a/android/app/src/main/java/io/github/sherazi5110/cloudstream/I18n.kt
++++ b/android/app/src/main/java/io/github/sherazi5110/cloudstream/I18n.kt
+@@ -15,7 +15,7 @@ object I18n {
+     /** The languages offered: code to its own name. */
+     val languages = linkedMapOf("" to "System default", "en" to "English", "ur" to "اردو (Urdu)", "hi" to "हिन्दी (Hindi)",
+         "ar" to "العربية (Arabic)", "es" to "Español (Spanish)", "fr" to "Français (French)", "pt" to "Português (Portuguese)",
+-        "tr" to "Türkçe (Turkish)", "id" to "Bahasa Indonesia (Indonesian)")
++        "tr" to "Türkçe (Turkish)", "id" to "Bahasa Indonesia (Indonesian)", "ko" to "한국어 (Korean)")
+ 
+     /** The language in use ("en" when none of ours matches the system's). */
+     var current by mutableStateOf("en")
